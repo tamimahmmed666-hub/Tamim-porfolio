@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Tamim Ahmed | SEO Specialist</title>
+<meta name="description" content="Technical SEO, Keyword Research, On-Page SEO & Tracking Setup Specialist" />
+<style>
+body {
+margin: 0;
+font-family: Arial, sans-serif;
+background: #0f172a;
+color: #e2e8f0;
+}
+header {
+padding: 60px 20px;
+text-align: center;
+}
+h1 {
+font-size: 36px;
+margin-bottom: 10px;
+}
+p {
+color: #94a3b8;
+}
+.container {
+max-width: 900px;
+margin: auto;
+padding: 20px;
+}
+.card {
+background: #1e293b;
+padding: 20px;
+margin: 20px 0;
+border-radius: 10px;
+}
+h2 {
+margin-bottom: 10px;
+}
+.contact a {
+display: block;
+color: #38bdf8;
+text-decoration: none;
+margin: 5px 0;
+}
+footer {
+text-align: center;
+padding: 20px;
+font-size: 14px;
+color: #64748b;
+}
+</style>
+</head>
+<body>
+<header>
+<h1>Tamim Ahmed</h1>
+<p>Technical SEO Specialist | Keyword Research | On-Page SEO | Tracking Setup</p>
+</header>
+
+<div class="container">
+<div class="card">
+<h2>About Me</h2>
+<p>I specialize in Technical SEO, Keyword Research, On-Page Optimization, and SEO Tracking Setup. I help websites rank better, load faster, and perform efficiently in search engines.</p>
+</div>
+
+<div class="card">
+<h2>My Services</h2>
+<ul>
+<li>Technical SEO Audits</li>
+<li>Keyword Research & Strategy</li>
+<li>On-Page SEO Optimization</li>
+<li>Google Analytics & Search Console Setup</li>
+</ul>
+</div>
+
+<div class="card contact">
+<h2>Contact</h2>
+<a href="tel:01760679645">Phone: 01760679645</a>
+<a href="mailto:tamimahmmed666@gmail.com">Email: tamimahmmed666@gmail.com</a>
+<a href="https://wa.me/8801760679645">WhatsApp Me</a>
+</div>
+</div>
+
+<footer>
+<p>© 2026 Tamim Ahmed. All rights reserved.</p>
+</footer>
+</body>
+</html>
